@@ -1,0 +1,5 @@
+name: "find_skills"
+title: "Find Skills"
+description: "Discover and install agent skills from skills.sh and GitHub when the user asks to find or install a skill, or asks whether one exists for a task."
+category: "Work and knowledge"
+include_in_prompt: true
